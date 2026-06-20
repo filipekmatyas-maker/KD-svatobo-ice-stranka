@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KD Svatobořice-Mistřín" />
+  <title>Rauty a oslavy | KD Svatobořice‑Mistřín</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  
+<header class="navbar">
+  <a href="index.html" class="logo">
+    <span class="logo-mark">KD</span>
+    <span class="logo-text">Svatobořice‑Mistřín</span>
+  </a>
+
+  <button class="menu-toggle" aria-label="Otevřít navigaci">☰</button>
+
+  <nav class="nav-links">
+    <a href="index.html">Domů</a>
+    <a href="denni-menu.html">Denní menu</a>
+    <a href="prostory.html">Prostory</a>
+    <a href="rauty.html">Rauty</a>
+    <a href="galerie.html">Galerie</a>
+    <a href="kontakt.html" class="nav-btn">Kontakt</a>
+  </nav>
+</header>
+
+  <main>
+    
+<section class="page-hero buffet-hero">
+  <div class="page-hero-content reveal">
+    <div class="eyebrow">Rauty a oslavy</div>
+    <h1>Poptávka akce</h1>
+    <p>
+      Pošlete termín, počet osob a stručnou představu. Ozveme se vám s možnostmi.
+    </p>
+  </div>
+</section>
+
+<section class="section buffet-page">
+  <div class="buffet-copy reveal">
+    <div class="eyebrow">Na domluvě záleží</div>
+    <h2>Raut, oslava nebo firemní večer.</h2>
+    <p>
+      Prostor a občerstvení lze připravit podle charakteru akce.
+      Do zprávy napište termín, počet osob a přibližnou představu o občerstvení.
+    </p>
+
+    <div class="check-list">
+      <span>✓ Rodinné oslavy</span>
+      <span>✓ Firemní večírky</span>
+      <span>✓ Svatby a hostiny</span>
+      <span>✓ Rauty a občerstvení</span>
+    </div>
+  </div>
+
+  <form class="inquiry-form reveal" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="689ebc79-532f-4594-894b-cbcc098f4129">
+    <input type="hidden" name="subject" value="Nová poptávka rautu / akce z webu KD Svatobořice-Mistřín">
+
+    <div class="form-row">
+      <input type="text" name="jmeno" placeholder="Jméno a příjmení" required>
+      <input type="tel" name="telefon" placeholder="Telefon" required>
+    </div>
+
+    <div class="form-row">
+      <input type="email" name="email" placeholder="E-mail">
+      <input type="date" name="termin" required>
+    </div>
+
+    <div class="form-row">
+      <select name="typ_akce" required>
+        <option value="">Typ akce</option>
+        <option>Rodinná oslava</option>
+        <option>Firemní akce</option>
+        <option>Svatba</option>
+        <option>Raut</option>
+        <option>Kulturní akce</option>
+        <option>Jiné</option>
+      </select>
+
+      <select name="pocet_osob" required>
+        <option value="">Počet osob</option>
+        <option>do 20 osob</option>
+        <option>20–40 osob</option>
+        <option>40–80 osob</option>
+        <option>80+ osob</option>
+      </select>
+    </div>
+
+    <textarea name="zprava" placeholder="Napište představu o akci, čase, občerstvení, prostoru a dalších požadavcích..." required></textarea>
+    <button class="btn" type="submit">Odeslat poptávku</button>
+  </form>
+</section>
+
+  </main>
+  
+<footer class="footer">
+  <div>
+    <h3>KD Svatobořice‑Mistřín</h3>
+    <p>Kulturní dům a restaurace pro oslavy, rauty, společenské akce a příjemné posezení.</p>
+  </div>
+
+  <div>
+    <h4>Stránky</h4>
+    <a href="denni-menu.html">Denní menu</a>
+    <a href="prostory.html">Prostory</a>
+    <a href="rauty.html">Rauty a oslavy</a>
+    <a href="galerie.html">Galerie</a>
+  </div>
+
+  <div>
+    <h4>Kontakt</h4>
+    <p>Hlavní 1080/111</p>
+    <p>696 04 Svatobořice‑Mistřín</p>
+    <p>+420 608 818 130</p>
+  </div>
+</footer>
+
+<div class="copyright">© 2026 KD Svatobořice‑Mistřín. Všechna práva vyhrazena.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
